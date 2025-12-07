@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Our Products</h1>
+
+  <div class="products-container">
+    <div class="product">
+      <img src="img1.jpg" alt="Product 1">
+      <p>Price: $25</p>
+      <button onclick="addToCart('Product 1', 25)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img2.jpg" alt="Product 2">
+      <p>Price: $40</p>
+      <button onclick="addToCart('Product 2', 40)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img3.jpg" alt="Product 3">
+      <p>Price: $32</p>
+      <button onclick="addToCart('Product 3', 32)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img4.jpg" alt="Product 4">
+      <p>Price: $18</p>
+      <button onclick="addToCart('Product 4', 18)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img5.jpg" alt="Product 5">
+      <p>Price: $22</p>
+      <button onclick="addToCart('Product 5', 22)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img6.jpg" alt="Product 6">
+      <p>Price: $35</p>
+      <button onclick="addToCart('Product 6', 35)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img7.jpg" alt="Product 7">
+      <p>Price: $28</p>
+      <button onclick="addToCart('Product 7', 28)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img8.jpg" alt="Product 8">
+      <p>Price: $45</p>
+      <button onclick="addToCart('Product 8', 45)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img9.jpg" alt="Product 9">
+      <p>Price: $38</p>
+      <button onclick="addToCart('Product 9', 38)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img10.jpg" alt="Product 10">
+      <p>Price: $30</p>
+      <button onclick="addToCart('Product 10', 30)">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="img11.jpg" alt="Product 11">
+      <p>Price: $247</p>
+      <button onclick="addToCart('Product 11', 247)">Add</button>
+    </div>
+     <div class="product">
+      <img src="IMG_٢٠٢٥١٠١٧_٢٠٠١٤٤.jpg" alt="Product 10">
+      <p>Price: $7690</p>
+      <button onclick="addToCart('Product 10',7690 )">Add</button>
+    </div>
+     <div class="product">
+      <img src="IMG_٢٠٢٥١٠١٧_٢٠٠٢٣٩.jpg" alt="Product 10">
+      <p>Price: $3760</p>
+      <button onclick="addToCart('Product 10', 3760)">Add</button>
+    </div>
+     <div class="product">
+      <img src="IMG_٢٠٢٥١٠١٧_٢٠٠٢٠٤.jpg" alt="Product 10">
+      <p>Price: $3260</p>
+      <button onclick="addToCart('Product 10', 3260)">Add</button>
+    </div>
+     <div class="product">
+      <img src="Screenshot_٢٠٢٥-١٠-١٧-٢٠-٠٢-٤٩-٣١٩_com.miui.gallery-edit.jpg" alt="Product 10">
+      <p>Price: $930</p>
+      <button onclick="addToCart('Product 10',930)">Add</button>
+    </div>
+     <div class="product">
+      <img src="Screenshot_٢٠٢٥-١٠-١٧-١٩-٥٩-٥٩-٣٣٢_com.android.chrome-edit.jpg" alt="Product 10">
+      <p>Price: $320</p>
+      <button onclick="addToCart('Product 10', 320)">Add</button>
+    </div>
+     <div class="product">
+      <img src="Screenshot_٢٠٢٥-١٠-١٧-٢٠-٠٠-٢٤-٩٧٣_com.android.chrome-edit.jpg" alt="Product 10">
+      <p>Price: $3920</p>
+      <button onclick="addToCart('Product 10', 3920)">Add</button>
+    </div>
+     <div class="product">
+      <img src="WhatsApp Image 2025-11-04 at 17.31.38_20945394.jpg" alt="Product 10">
+      <p>Price: $3000000</p>
+      <button onclick="addToCart('Product 10', 3000000)">Add</button>
+    </div>
+   
+  </div>
+  
+  
+  <br>
+  <a href="cart.html"><button>Go to Cart</button></a>
+
+  <script>
+    function addToCart(productName, price) {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart.push({ name: productName, price: price, quantity: 1 });
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(productName + " added to cart!");
+    }
+  </script>
+</body>
+</html>
